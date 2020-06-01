@@ -1,3 +1,31 @@
+# test Server
+
+### URL
+* URL:http://aa2190gol0.smartrelease.jp/
+
+### WP
+* URL:http://aa2190gol0.smartrelease.jp/mizuho/wp/
+* User:commude_admin
+* PW:mizu_admi_1958
+
+### FTP
+* Host: 150.60.60.174
+* User: m1zuh0_adm1n
+* PW: 9J9m5W1P
+* Dir: 
+
+### User portal
+* URL: https://portal.secure.ne.jp/loginform/
+* ID: R10005232175
+* pass: z2Hd535vuK
+* web server name: aa219.secure.ne.jp
+
+### DB
+* PhpMyAdmin: 
+* DB name: 
+* DB user: aa2190gol0
+* DB PW: YJJw46Df
+
 # Live Server
 
 ### URL
