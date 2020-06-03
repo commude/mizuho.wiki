@@ -37,15 +37,15 @@
 * PW:mizu_admi_1958
 
 ### FTP
-* Host: 210.250.251.49
+* Host: 164.46.108.51
 * User: m1zuh0-adm1n
 * PW: t3di-6cn-fxr
 * Dir: 
 
 ### User portal
-* URL: 
-* ID: 
-* pass: 
+* URL: https://my.zenlogic.jp/configurations/340/server_info
+* ID: daichi_kubota@commude.co.jp
+* pass: Commude46402
 * web server name: 
 
 ### DB
