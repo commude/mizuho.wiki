@@ -2,7 +2,8 @@
 
 ### URL
 * URL:http://aa2190gol0.smartrelease.jp/
-
+* ID: mizuho
+* PW: 1958
 ### WP
 * URL:http://aa2190gol0.smartrelease.jp/mizuho/wp/
 * User:commude_admin
